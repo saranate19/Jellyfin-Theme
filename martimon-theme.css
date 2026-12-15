@@ -3890,3 +3890,146 @@ body:has(video.htmlvideoplayer) .dialogBackdropOpened {
 .layout-desktop .je-calendar-title {
     font-size: 1.5em !important;
 }
+
+html.layout-mobile {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+.layout-mobile {
+    --appBarHeight: 3.75em;
+    --sidePadding: 4vw;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child {
+    gap: 6px;
+    padding-inline: 8px !important;
+    min-height: 56px !important;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root,
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:not(:empty) {
+    min-height: 44px;
+    min-width: 0;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child .MuiButton-root {
+    min-height: 36px;
+    padding-inline: 12px;
+    font-size: 0.875rem;
+}
+
+.layout-mobile .MuiAppBar-root .MuiIconButton-root {
+    padding: 8px !important;
+}
+
+.layout-mobile .MuiToolbar-root > .headerRight[data-je-header-fallback],
+.layout-mobile .je-header-actions-host,
+.layout-mobile #je-header-buttons-group {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.layout-mobile .je-header-actions-host::-webkit-scrollbar,
+.layout-mobile #je-header-buttons-group::-webkit-scrollbar {
+    display: none;
+}
+
+.layout-mobile .headerRight {
+    height: 40px !important;
+    padding: 0 4px !important;
+    min-width: 0;
+}
+
+.layout-mobile .headerRight .headerButton {
+    padding: 0.4em !important;
+}
+
+.layout-mobile .pageTitle {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 1.1rem !important;
+}
+
+.layout-mobile .emby-tab-button {
+    height: 38px !important;
+    padding: 0 0.9em !important;
+    font-size: 0.85rem !important;
+}
+
+.layout-mobile .headerTabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+@media (min-width: 381px) and (max-width: 480px) {
+    .layout-mobile .pageTitle:not(.pageTitleWithLogo):not(:empty) {
+        position: absolute !important;
+        margin-left: 50% !important;
+        transform: translate(-50%, 0) !important;
+        top: 60px !important;
+        max-width: 90vw;
+    }
+
+    .layout-mobile .headerTop:has(.pageTitle:not(.pageTitleWithLogo):not(:empty)) {
+        align-items: start !important;
+    }
+
+    .layout-mobile .skinHeader:has(.pageTitle:not(.pageTitleWithLogo):not(:empty)) {
+        height: 110px !important;
+    }
+
+    .layout-mobile .skinHeader:has(.pageTitle:not(.pageTitleWithLogo):not(:empty)):has(.sectionTabs:not(.hide)) {
+        height: 140px !important;
+    }
+
+    html:not(:has(.MuiAppBar-root)).layout-mobile .libraryPage:not(.noSecondaryNavPage) {
+        padding-top: 9.5em !important;
+    }
+
+    .layout-mobile .headroom--unpinned:has(.headerTabs.sectionTabs:not(.hide)):has(.pageTitle:not(.pageTitleWithLogo):not(:empty)) {
+        transform: translateY(-60%);
+    }
+}
+
+.layout-mobile .sectionTitle,
+.layout-mobile .sectionTitle-cards,
+.layout-mobile h2.sectionTitle {
+    font-size: 1.05rem !important;
+    line-height: 1.3 !important;
+}
+
+.layout-mobile .cardText {
+    font-size: 0.8rem;
+    line-height: 1.35;
+}
+
+.layout-mobile .btnPlay.detailButton {
+    letter-spacing: 0.03em;
+}
+
+.layout-mobile #itemDetailPage .itemDetailsGroup .detailsGroupItem > .label {
+    letter-spacing: 0.05em;
+}
+
+.layout-mobile #itemDetailPage .trackSelectionFieldContainer > label {
+    left: 16px;
+    top: 8px;
+    letter-spacing: 0.05em;
+}
+
+.layout-mobile #itemDetailPage .trackSelections .emby-select-withcolor {
+    padding: 24px 36px 0 16px !important;
+    font-size: 0.9em;
+}
+
+.layout-mobile .overview,
+.layout-mobile .detail-clamp-text {
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
