@@ -1275,14 +1275,17 @@ h2 {
 
 .layout-desktop .detail-clamp-text {
     -webkit-line-clamp: 2;
+    line-clamp: 2;
 }
 
 .layout-mobile .detail-clamp-text {
     -webkit-line-clamp: 4;
+    line-clamp: 4;
 }
 
 .layout-tv .detail-clamp-text {
     -webkit-line-clamp: 10;
+    line-clamp: 10;
     transition: none;
 }
 
@@ -1353,6 +1356,7 @@ h2 {
 .starIcon {
     background: linear-gradient(to right, #90cea1, #01b4e4);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     margin-left: -0.125em;
     transform: translateY(-0.02em);
@@ -3903,14 +3907,51 @@ html.layout-mobile {
 
 .layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child {
     gap: 6px;
-    padding-inline: 8px !important;
+    padding-inline: 10px !important;
+    padding-top: .6em;
     min-height: 56px !important;
+    flex-wrap: nowrap !important;
+    align-items: center;
 }
 
 .layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root,
 .layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:not(:empty) {
-    min-height: 44px;
-    min-width: 0;
+    height: 44px !important;
+    min-height: 44px !important;
+    flex-shrink: 0;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiIconButton-root {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:not(:has(.MuiAvatar-root)) {
+    padding: 0 4px !important;
+    gap: 0 !important;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:not(:has(.MuiAvatar-root)) button,
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:not(:has(.MuiAvatar-root)) .MuiIconButton-root {
+    width: 36px !important;
+    height: 36px !important;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:has(.MuiAvatar-root) {
+    width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    padding: 0 !important;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:has(.MuiAvatar-root) .MuiIconButton-root {
+    padding: 0 !important;
+}
+
+.layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:has(.MuiAvatar-root) .MuiAvatar-root {
+    width: 34px !important;
+    height: 34px !important;
 }
 
 .layout-mobile .MuiAppBar-root > .MuiToolbar-root:first-child .MuiButton-root {
@@ -3919,23 +3960,43 @@ html.layout-mobile {
     font-size: 0.875rem;
 }
 
-.layout-mobile .MuiAppBar-root .MuiIconButton-root {
-    padding: 8px !important;
-}
-
 .layout-mobile .MuiToolbar-root > .headerRight[data-je-header-fallback],
-.layout-mobile .je-header-actions-host,
-.layout-mobile #je-header-buttons-group {
-    flex: 0 1 auto !important;
-    min-width: 0 !important;
+.layout-mobile .je-header-actions-host {
+    flex: 0 0 auto !important;
     width: auto !important;
-    overflow-x: auto;
-    scrollbar-width: none;
+    min-width: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
 }
 
-.layout-mobile .je-header-actions-host::-webkit-scrollbar,
-.layout-mobile #je-header-buttons-group::-webkit-scrollbar {
-    display: none;
+.layout-mobile #je-header-buttons-group {
+    flex-wrap: nowrap !important;
+    height: 44px;
+    padding: 0 4px;
+    gap: 0;
+    border-radius: 50px;
+    background-color: var(--wx-glass) !important;
+    border: 1px solid var(--wx-border);
+    -webkit-backdrop-filter: var(--wx-glass-filter);
+    backdrop-filter: var(--wx-glass-filter);
+}
+
+.layout-mobile #je-header-buttons-group button,
+.layout-mobile #je-header-buttons-group .MuiIconButton-root,
+.layout-mobile #je-header-buttons-group .headerButton {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.layout-mobile .MuiAppBar-root .MuiSvgIcon-root,
+.layout-mobile #je-header-buttons-group .material-icons {
+    font-size: 20px !important;
 }
 
 .layout-mobile .headerRight {
