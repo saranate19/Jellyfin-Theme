@@ -9,7 +9,6 @@ A monochrome, frosted-glass theme for Jellyfin 12.
 - Frosted-glass header, menus and dialogs, with a white active-tab pill
 - Full-height hero for the Media Bar Enhanced plugin (title logo, info line, buttons, dots)
 - Home rows that start at the page margin and run off the right edge
-- Large Top 10 rows with big rank numbers (Home Screen Sections Plus)
 - Series page with the episode carousel lined up with the rest of the page
 - Minimal video player: thin full-width progress line, time and "Ends at" on the left, centered transport, volume / subtitles / audio / settings / fullscreen on the right
 - Player scales down on one line in small windows
@@ -23,7 +22,7 @@ A monochrome, frosted-glass theme for Jellyfin 12.
 2. Replace the contents with this line, using your own GitHub user and repo name:
 
    ```css
-   @import url("https://cdn.jsdelivr.net/gh/saranate19/Jellyfin-Theme@v1.1.0/martimon-theme.css");
+   @import url("https://cdn.jsdelivr.net/gh/saranate19/Jellyfin-Theme@7fddd04/martimon-theme.css");
    ```
 
 3. Save, then reload the page with **Ctrl+F5**.
@@ -41,7 +40,6 @@ The theme styles these if they are installed. It works without them. Follow each
 | Plugin | Author | Affects | Repo |
 | --- | --- | --- | --- |
 | Media Bar Enhanced | CodeDevMLH (fork of IAmParadox27's Media Bar) | Home hero carousel | [CodeDevMLH/jellyfin-plugin-media-bar-enhanced](https://github.com/CodeDevMLH/jellyfin-plugin-media-bar-enhanced) |
-| Home Screen Sections Plus | MarvinBost (fork of IAmParadox27's Home Screen Sections) | Top 10 rows | [MarvinBost/jellyfin-plugin-home-sections-plus](https://github.com/MarvinBost/jellyfin-plugin-home-sections-plus) |
 | KefinTweaks | ranaldsgift | Extra home sections, watchlist | [ranaldsgift/KefinTweaks](https://github.com/ranaldsgift/KefinTweaks) |
 | Studio Hubs | G-grbz (part of Jellyfin-MonWUI) | Studio tiles | [G-grbz/Jellyfin-MonWUI-Plugin](https://github.com/G-grbz/Jellyfin-MonWUI-Plugin) |
 | Jellyfin Enhanced | n00bcodr | Watchlist and extra buttons | [n00bcodr/Jellyfin-Enhanced](https://github.com/n00bcodr/Jellyfin-Enhanced) |
@@ -62,21 +60,6 @@ Most colours and sizes are set as variables at the top of the file:
 ```
 
 Change them in your own Custom CSS below the `@import` line instead of editing the hosted file, so updates don't overwrite your changes.
-
-### Top 10 size
-
-The numbers scale with the cards, so usually you only need the first value:
-
-```css
-:root {
-    --wx-top10-card: 22vw;        /* card width, try 18-24vw on desktop */
-    --wx-top10-gap: 34cqw;        /* room for the number */
-    --wx-top10-number: 62cqw;     /* size of 1-9 */
-    --wx-top10-number-10: 47cqw;  /* size of 10 */
-}
-```
-
-Smaller screens have their own card width (30vw, 38vw and 56vw). Setting `--wx-top10-card` like this replaces all of them, so wrap it in `@media (min-width: 75.01em) { ... }` to change desktop only.
 
 ## Add your own icon / logo (optional)
 
@@ -165,7 +148,7 @@ Upload an image under Dashboard → General → Branding, then add:
 
 ## Credits
 
-Thanks to the authors of the plugins this theme styles: CodeDevMLH and IAmParadox27 (Media Bar), MarvinBost (Home Screen Sections Plus), ranaldsgift (KefinTweaks), G-grbz (Studio Hubs / MonWUI), n00bcodr (Jellyfin Enhanced, JavaScript Injector) and Namo2 (InPlayerEpisodePreview).
+Thanks to the authors of the plugins this theme styles: CodeDevMLH and IAmParadox27 (Media Bar), ranaldsgift (KefinTweaks), G-grbz (Studio Hubs / MonWUI), n00bcodr (Jellyfin Enhanced, JavaScript Injector) and Namo2 (InPlayerEpisodePreview).
 
 ## License
 
